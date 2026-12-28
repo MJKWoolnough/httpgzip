@@ -1,7 +1,7 @@
 // Package httpgzip is a simple wrapper around http.FileServer that looks for
 // a compressed version of a file and serves that if the client requested
 // compressed content.
-package httpgzip // import "vimagination.zapto.org/httpgzip"
+package httpgzip
 
 import (
 	"io"
